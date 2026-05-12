@@ -18,16 +18,16 @@ Event listener actions like `BillingServicesOnTransactionStateChange` and `Billi
 
 ### 2. [Simple Product Purchase](use-case-2-simple-purchase.md)
 
-- **What it does:** Complete purchase flow with automatic transaction finishing
+- **What it does:** Complete purchase flow with automatic transaction finishing and local verification gating
 - **Complexity:** Basic
-- **Actions:** 4 (InitializeStore, CanMakePayments, BuyProduct, OnTransactionStateChange)
+- **Actions:** 5 (InitializeStore, CanMakePayments, BuyProduct, OnTransactionStateChange, GetTransactionInfo)
 - **Best for:** Basic IAP implementation, non-consumables, simple consumables
 
 ---
 
 ### 3. [Restore Previous Purchases](use-case-3-restore-purchases.md)
 
-- **What it does:** Restore non-consumable and subscription purchases on reinstall
+- **What it does:** Restore non-consumable and subscription purchases on reinstall, but only grant verified transactions
 - **Complexity:** Intermediate
 - **Actions:** 6 (InitializeStore, RestorePurchases, OnRestorePurchasesComplete, GetRestorePurchasesSuccessResult, GetRestoredTransactionInfo, FinishTransactions)
 - **Best for:** Account recovery, device transfers, non-consumables
@@ -72,7 +72,7 @@ Event listener actions like `BillingServicesOnTransactionStateChange` and `Billi
 | BillingServicesBuyProduct | Start purchase flow | Use Cases 2, 4 |
 | BillingServicesGetBuyProductError | Read cached buy error after failure | Use Cases 2, 4 |
 | BillingServicesOnTransactionStateChange | Monitor purchase state | Use Cases 2, 4 |
-| BillingServicesGetTransactionInfo | Read receipt + transaction details | Use Cases 4, 5 |
+| BillingServicesGetTransactionInfo | Read receipt, verification state, and transaction details | Use Cases 2, 4, 5 |
 | BillingServicesSetReceiptVerificationState | Set verification result from server | Use Cases 4, 5 |
 | BillingServicesFinishTransactions | Finish transactions | Use Cases 3, 4, 5 |
 | BillingServicesGetTransactions | Get pending transaction queue | Use Case 5 |
@@ -87,7 +87,7 @@ Event listener actions like `BillingServicesOnTransactionStateChange` and `Billi
 ## Transaction States
 
 **Purchasing**: User is in payment flow
-**Purchased**: Payment successful, ready to grant content
+**Purchased**: Payment reached completed state, but grant content only if `receiptVerificationState == Success`
 **Failed**: Purchase failed or cancelled
 **Deferred**: Awaiting approval (parental controls)
 
@@ -97,6 +97,7 @@ Event listener actions like `BillingServicesOnTransactionStateChange` and `Billi
 - Transactions finish automatically after Purchased state
 - Simpler implementation
 - Use for basic purchases
+- Still require `receiptVerificationState == Success` before granting content
 
 **Disabled (Advanced):**
 - Manual control over transaction completion

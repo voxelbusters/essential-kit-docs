@@ -8,7 +8,7 @@ Load saved data when app starts and listen for changes from other devices.
 |--------|---------|
 | CloudServicesGetValue | Load saved data |
 | CloudServicesOnSavedDataChange | Listen for remote updates |
-| CloudServicesGetChangedKeyInfo | Read key name by index (optional) |
+| CloudServicesGetChangedKeys | Read changed key list (optional helper) |
 
 ## Variables Needed
 - playerLevel (Int)
@@ -37,11 +37,10 @@ Repeat for each key you want to load.
   - dataChangedEvent → HandleRemoteChange
 
 ### 3. State: HandleRemoteChange
-Loop `keyIndex = 0..changedKeys.Length-1` and for each key:
-1. (Optional) `CloudServicesGetChangedKeyInfo(keyIndex)` → `keyName`
-2. If you need conflict handling, call `CloudServicesGetCloudAndLocalCacheValues(keyName)` to get both values:
+Use the `changedKeys` array from `CloudServicesOnSavedDataChange` directly, or call `CloudServicesGetChangedKeys` to fetch the same cached list in a later state. Loop `keyIndex = 0..changedKeys.Length-1` and read each key using PlayMaker Array Get.
+1. If you need conflict handling, call `CloudServicesGetCloudAndLocalCacheValues(keyName)` to get both values:
    - decide your policy (cloud wins / local wins / max wins / prompt user)
-3. Otherwise, just reload from cloud:
+2. Otherwise, just reload from cloud:
    - If keyName == "player_level" → `CloudServicesGetValue("player_level", valueType:Int)` and update `playerLevel`
    - If keyName == "total_score" → `CloudServicesGetValue("total_score", valueType:Int)` and update `totalScore`
 

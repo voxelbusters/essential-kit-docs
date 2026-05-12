@@ -176,12 +176,30 @@ Use C#'s `Uri` class to extract deep link data:
 ```csharp
 void HandleLevel(Uri uri)
 {
-    // mygame://level/5 or https://yourgame.com/level/5
-    string[] segments = uri.Segments; // ["/", "level/", "5"]
+    // Custom scheme: mygame://level/5
+    // Universal link: https://yourgame.com/level/5
+    string[] segments = uri.Segments;
+    string levelId = null;
 
-    if (segments.Length > 2)
+    if (uri.Scheme == "https")
     {
-        string levelId = segments[2].TrimEnd('/'); // "5"
+        // ["/", "level/", "5"]
+        if (segments.Length > 2)
+        {
+            levelId = segments[2].TrimEnd('/');
+        }
+    }
+    else if (uri.Host.Equals("level", StringComparison.OrdinalIgnoreCase))
+    {
+        // ["/", "5"]
+        if (segments.Length > 1)
+        {
+            levelId = segments[1].TrimEnd('/');
+        }
+    }
+
+    if (!string.IsNullOrEmpty(levelId))
+    {
         Debug.Log($"Loading level: {levelId}");
         Debug.Log($"Trigger gameplay load for level {levelId}.");
     }
@@ -237,7 +255,9 @@ void HandleTournament(Uri uri)
 {
     // mygame://tournament/weekly_pvp?auto_join=true
     string[] segments = uri.Segments;
-    string tournamentId = segments.Length > 1 ? segments[1].TrimEnd('/') : null;
+    string tournamentId = uri.Host.Equals("tournament", StringComparison.OrdinalIgnoreCase) && segments.Length > 1
+        ? segments[1].TrimEnd('/')
+        : null;
 
     Dictionary<string, string> parameters = ParseQuery(uri.Query);
     bool autoJoin = parameters.TryGetValue("auto_join", out string flag) && flag == "true";
@@ -264,7 +284,9 @@ void HandleLevelChallenge(Uri uri)
 {
     // mygame://level/25?challenge=speedrun&score=1337
     string[] segments = uri.Segments;
-    string levelId = segments.Length > 1 ? segments[1].TrimEnd('/') : null;
+    string levelId = uri.Host.Equals("level", StringComparison.OrdinalIgnoreCase) && segments.Length > 1
+        ? segments[1].TrimEnd('/')
+        : null;
 
     Dictionary<string, string> parameters = ParseQuery(uri.Query);
     parameters.TryGetValue("challenge", out string challengeType);
@@ -398,6 +420,10 @@ void Awake()
 
     // Set delegate if needed
     DeepLinkServices.Delegate = new GameDeepLinkDelegate();
+
+    // Reattach handlers after Initialize if you manually reinitialize at runtime.
+    DeepLinkServices.OnCustomSchemeUrlOpen += OnCustomSchemeUrlOpen;
+    DeepLinkServices.OnUniversalLinkOpen += OnUniversalLinkOpen;
 }
 ```
 
@@ -408,6 +434,10 @@ void Awake()
 
 {% hint style="info" %}
 For standard usage, skip manual initialization. Essential Kit handles setup automatically based on your [Settings configuration](setup/).
+{% endhint %}
+
+{% hint style="warning" %}
+`DeepLinkServices.Initialize()` clears the deep-link event subscribers before rebuilding the native interface. If you reinitialize at runtime, attach your event handlers again after that call.
 {% endhint %}
 
 ## Related Guides

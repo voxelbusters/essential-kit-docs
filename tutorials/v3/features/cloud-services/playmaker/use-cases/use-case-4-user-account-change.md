@@ -7,6 +7,7 @@ React when the cloud user account status changes (signed in/out, restricted, etc
 | Action | Purpose |
 |--------|---------|
 | CloudServicesOnUserChange | Listen for cloud user status changes (persistent) |
+| CloudServicesGetUserInfo | Read cached user id/status after availability event |
 | CloudServicesSynchronize | Sync after user becomes available (optional) |
 
 ## Variables Needed
@@ -23,7 +24,7 @@ React when the cloud user account status changes (signed in/out, restricted, etc
   - couldNotDetermineEvent → CloudUnavailable
 
 ### 2. State: CloudAvailable
-Enable cloud save UI and optionally call `CloudServicesSynchronize` to refresh snapshot/values.
+Call `CloudServicesGetUserInfo` to read `userId` and `accountStatus`, enable cloud save UI, and optionally call `CloudServicesSynchronize` to refresh snapshot/values.
 
 ### 3. State: CloudUnavailable
 Disable cloud save UI and fall back to local-only storage.
@@ -31,4 +32,3 @@ Disable cloud save UI and fall back to local-only storage.
 ## Notes
 - On iOS this commonly maps to iCloud account availability.
 - Keep this listener active if your app needs to respond during runtime.
-

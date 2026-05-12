@@ -47,13 +47,11 @@ Controls when the rating prompt appears based on app usage patterns.
 | Setting | Platform | Description |
 | --- | --- | --- |
 | **Initial Prompt Constraints** | All | Conditions that must be met before first rating prompt |
-| Min Hours | All | Hours since first app launch (e.g., 24 for 1 day) |
-| Min Launches | All | Number of app launches required (e.g., 5) |
-| Min Significant Events | All | Custom events you track (e.g., 3 levels completed) |
-| Min Elapsed Days | All | Days since installation (e.g., 7) |
+| Initial Prompt Constraints > Min Hours | All | Minimum hours before the first prompt can appear |
+| Initial Prompt Constraints > Min Launches | All | Minimum app launches before the first prompt can appear |
 | **Repeat Prompt Constraints** | All | Conditions for showing prompts again after user declines |
-| Min Hours | All | Hours to wait before re-prompting |
-| Min Launches | All | App launches before re-prompting |
+| Repeat Prompt Constraints > Min Hours | All | Minimum hours before a repeat prompt can appear |
+| Repeat Prompt Constraints > Min Launches | All | Minimum app launches before a repeat prompt can appear |
 
 {% hint style="info" %}
 Need a working baseline? Run the sample at `Assets/Plugins/VoxelBusters/EssentialKit/Examples/Scenes/RateMyAppDemo.unity` to confirm your settings before wiring the feature into production screens.

@@ -48,7 +48,7 @@ using VoxelBusters.EssentialKit;
 When **Auto Show** is enabled in settings, Essential Kit automatically checks constraints on each app launch and shows the rating prompt when conditions are met.
 
 This workflow requires no code - just configure constraints in [settings](setup.md):
-- Min launches, hours, significant events, elapsed days
+- Min launches and hours for the initial and repeat prompt windows
 - Confirmation dialog (recommended)
 - Repeat constraints for users who decline
 
@@ -75,7 +75,7 @@ void OnLevelComplete()
 }
 ```
 
-This method returns `true` only when all configured constraints (launches, hours, events, days) are satisfied.
+This method returns `true` only when the configured launch-count and elapsed-hours constraints are satisfied.
 
 ### Request Review Immediately
 
@@ -167,7 +167,7 @@ void OnAchievementUnlocked()
 }
 ```
 
-You can replace the `PlayerPrefs` logic with your analytics stack or backend-driven counters—what matters is deferring the prompt until the player hits the milestones you care about.
+You can replace the `PlayerPrefs` logic with your analytics stack or backend-driven counters. These are app-side gates that you control yourself; the built-in Rate My App settings only evaluate launches and elapsed hours.
 
 ## Data Properties
 
@@ -268,7 +268,7 @@ void Awake()
 - Dynamic configuration based on user segments
 
 {% hint style="warning" %}
-Calling `Initialize()` multiple times resets rating state. For most games, configure settings in the ScriptableObject instead.
+Calling `Initialize()` multiple times reconfigures the controller and restarts its evaluation flow. Avoid doing that during normal app execution; for most games, configure settings in the ScriptableObject instead.
 {% endhint %}
 
 ## Related Guides

@@ -18,6 +18,7 @@ Restore non-consumables and subscriptions (for example after reinstall or on a n
 - restoredCount (Int)
 - transactionIndex (Int)
 - productId (String)
+- receiptVerificationState (Enum: BillingReceiptVerificationState)
 
 ## Implementation Steps
 
@@ -41,8 +42,11 @@ Run `BillingServicesGetRestorePurchasesSuccessResult` → `restoredCount`.
 
 ### 6. Loop restored items
 Loop `transactionIndex = 0..restoredCount-1`:
-- `BillingServicesGetRestoredTransactionInfo(transactionIndex)` → `productId` (and transactionId if you need it)
-- Grant content based on `productId`
+- `BillingServicesGetRestoredTransactionInfo(transactionIndex)` → `productId`, `transactionState`, `receiptVerificationState`
+- Grant content only when:
+  - `transactionState == Purchased`
+  - `receiptVerificationState == Success`
+- If verification failed, do not restore the entitlement
 
 ### 7. FinishRestore
 Run `BillingServicesFinishTransactions` (either finish all cached/pending, or only the restored IDs you collected).
@@ -50,3 +54,4 @@ Run `BillingServicesFinishTransactions` (either finish all cached/pending, or on
 ## Notes
 - Consumables are not restorable (by design).
 - Prefer showing restore from a Settings screen rather than auto-restoring every launch.
+- Restored purchases should still pass local verification. A restored transaction that is not `ReceiptVerificationState.Success` should not grant content.

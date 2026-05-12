@@ -20,6 +20,7 @@ var annotated_dup =
         [ "AddressBookReadContactsResult", "d6/de4/class_voxel_busters_1_1_essential_kit_1_1_address_book_read_contacts_result.html", "d6/de4/class_voxel_busters_1_1_essential_kit_1_1_address_book_read_contacts_result" ],
         [ "AddressBookRequestContactsAccessResult", "db/d1b/class_voxel_busters_1_1_essential_kit_1_1_address_book_request_contacts_access_result.html", "db/d1b/class_voxel_busters_1_1_essential_kit_1_1_address_book_request_contacts_access_result" ],
         [ "AddressBookUnitySettings", "d8/d8d/class_voxel_busters_1_1_essential_kit_1_1_address_book_unity_settings.html", "d8/d8d/class_voxel_busters_1_1_essential_kit_1_1_address_book_unity_settings" ],
+        [ "AgeComplianceMockData", "da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data.html", "da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" ],
         [ "AgeRange", "d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range.html", "d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range" ],
         [ "AlertDialog", "d6/d61/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog.html", "d6/d61/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog" ],
         [ "AlertDialogBuilder", "d1/d29/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog_builder.html", "d1/d29/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog_builder" ],

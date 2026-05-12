@@ -6,7 +6,7 @@ description: "Configuring Notification Services for iOS and Android"
 
 ## Prerequisites
 - Essential Kit imported into the project from My Assets section of Package Manager
-- iOS builds require notification permission usage description for App Store submission
+- iOS builds require push-notification capability and signing configured correctly in your Apple developer setup for push workflows
 - Android builds require Firebase project with FCM enabled for push notifications
 - Custom notification sounds and icons placed in `Assets/StreamingAssets` folder
 
@@ -16,7 +16,7 @@ description: "Configuring Notification Services for iOS and Android"
 3. Set **Push Notification Service Type** to Custom (or None for local-only notifications)
 4. **Android only**: Assign white and colored small icons for notification tray display
 5. **Android only**: Copy `google-services.json` from Firebase Console to `Assets` folder for FCM integration
-6. **iOS only**: Essential Kit automatically configures APNS capabilities during build - no manual setup required
+6. **iOS only**: Essential Kit automatically configures APNS capabilities during build
 7. Changes to the settings asset are saved automatically. If you use source control, commit the updated `Resources/EssentialKitSettings.asset` file
 
 ### Configuration Reference
@@ -50,7 +50,7 @@ Essential Kit automatically configures notification capabilities during the buil
 
 **Manual steps required:**
 - **For push notifications only**: Create APNS certificates in Apple Developer Portal and configure them with your push notification server
-- **Permission description**: While not required by Essential Kit, iOS may reject App Store submissions without a clear notification usage description in your app's marketing materials
+- No additional notification permission text is exposed in Essential Kit Settings; focus on correct capability signing and a clear in-app explanation before requesting permission
 
 {% hint style="success" %}
 If you use manual provisioning profile configuration, ensure the **Push Notifications capability** is enabled for your app ID in the Apple Developer Portal.

@@ -33,11 +33,14 @@ Run `BillingServicesInitializeStore` and wait for `successEvent`.
 ### 2. Get pending queue
 Run `BillingServicesGetTransactions` → `transactionCount`.
 
+**Important:** This recovery flow assumes `BillingServicesGetTransactions` returns transactions that are already purchased but not yet finished. It is not the place to handle live purchase states like `Purchasing` or `Deferred`.
+
 ### 3. Loop each pending transaction
 Loop `transactionIndex = 0..transactionCount-1`:
 1. `BillingServicesGetTransactionInfo(transactionIndex)` → read `transactionId`, `productId`, `receipt`, `receiptVerificationState`.
-2. Send `receipt` (and `productId`/`transactionId`) to your backend for verification.
-3. Based on server response:
+2. If `receiptVerificationState != Success`, treat the transaction as invalid and do not grant content.
+3. If local verification succeeded, send `receipt` (and `productId`/`transactionId`) to your backend for verification.
+4. Based on server response:
    - **Verified**:
      - `BillingServicesSetReceiptVerificationState(transactionId, Success)`
      - Grant content (idempotent: don’t double-grant)
@@ -48,6 +51,7 @@ Loop `transactionIndex = 0..transactionCount-1`:
      - Finish or keep in queue based on your policy (retry later vs clear immediately)
 
 ## Notes
+- `BillingServicesGetTransactions` should already represent the unfinished purchased queue, so you normally do not need extra filtering for transaction states here.
 - If `receiptVerificationState` is already `Success`, you can skip verification and just ensure content is granted, then finish.
+- If `receiptVerificationState` is `Failed`, the transaction should not be treated as valid even if it is in `Purchased` state.
 - This use-case is the “recovery” flow for manual verification setups.
-

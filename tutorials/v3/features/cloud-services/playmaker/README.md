@@ -2,15 +2,20 @@
 
 Store and sync key-value data across devices using platform cloud storage.
 
-## Actions (9)
-- Write/read: `CloudServicesSetValue`, `CloudServicesGetValue` (supports Bool/Int/Float/String/ByteArray)
+## Actions (14)
+- Write/read: `CloudServicesSetValue`, `CloudServicesGetValue` (supports Bool/Int/Float/String)
+- Snapshot helper: `CloudServicesGetSnapshot` (reads full snapshot as JSON)
 - Existence: `CloudServicesHasKey` (checks current snapshot)
 - Sync: `CloudServicesSynchronize` (fires `successEvent` / `failureEvent`)
 - Change listener: `CloudServicesOnSavedDataChange` (persistent; fires `dataChangedEvent`)
-- Change helper: `CloudServicesGetChangedKeyInfo` (reads cached changed keys by index)
+- Change helper: `CloudServicesGetChangedKeys` (reads all cached changed keys as string array)
 - Conflict helper: `CloudServicesGetCloudAndLocalCacheValues` (reads both cloud + local cache value for a key)
 - User listener: `CloudServicesOnUserChange` (persistent; fires account status events)
+- User helper: `CloudServicesGetUserInfo` (reads cached user id/status)
 - Delete: `CloudServicesRemoveKey`, `CloudServicesRemoveAllKeys`
+- Easy Save 3 sync (requires `ENABLE_VOXELBUSTERS_ESSENTIAL_KIT_EASY_SAVE_SUPPORT`):
+  - `ES3EssentialKitCloudServicesSyncRawBytes`
+  - `ES3EssentialKitCloudServicesSyncKeyValues`
 
 ## Key patterns
 - **SetValue/GetValue are synchronous**. Use `CloudServicesSynchronize` when you want to push/pull changes and get a completion event.

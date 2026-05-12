@@ -12,13 +12,13 @@ Initialize the billing store and allow users to purchase a product (non-consumab
 | BillingServicesBuyProduct | Initiate purchase flow |
 | BillingServicesGetBuyProductError | Read cached buy error after failure (optional) |
 | BillingServicesOnTransactionStateChange | Listen for purchase state changes (persistent) |
-| BillingServicesGetTransactionInfo | Read transaction details after an event (optional) |
+| BillingServicesGetTransactionInfo | Read transaction state, verification state, and details after an event |
 
 ## Variables Needed
 - productId (String) = "premium_unlock" or "coins_100"
 - canMakePurchase (Bool)
-- transactionCount (Int)
-- transactionId (String) (optional, from GetTransactionInfo)
+- transactionId (String)
+- receiptVerificationState (Enum: BillingReceiptVerificationState)
 
 ## Implementation Steps
 
@@ -68,12 +68,19 @@ Call `BillingServicesGetBuyProductError` as soon as you enter this state.
 ### 6. State: WaitForTransactionEvents
 No action needed here (optional). Your `BillingServicesOnTransactionStateChange` state will fire:
 - `purchasingEvent` → show processing UI
-- `purchasedEvent` → grant content
+- `purchasedEvent` → read transaction info, then grant content only if `receiptVerificationState == Success`
 - `failedEvent` → go to `ShowBuyError`
 - `deferredEvent` → show pending/deferred UI
 
 ### 7. Read Transaction Details
-After `purchasedEvent` or `failedEvent`, call `BillingServicesGetTransactionInfo` with `transactionIndex = 0` to read details (transactionId, receipt, etc.).
+After `purchasedEvent` or `failedEvent`, call `BillingServicesGetTransactionInfo` with `transactionIndex = 0` to read details.
+- Read `transactionId`, `receipt`, and `receiptVerificationState`.
+- Grant content only when:
+  - `transactionState == Purchased`
+  - `receiptVerificationState == Success`
+- If `purchasedEvent` fires but `receiptVerificationState != Success`, treat the transaction as invalid and do not grant content.
+
+**Important:** `BillingReceiptVerificationState` is the result of local verification performed by the plugin by default. If verification fails, the transaction should not be treated as valid even if the state is `Purchased`.
 
 ## Purchase Flow
 ```
@@ -84,7 +91,9 @@ InitializeStore
         └─ BuyProduct
             └─ (events come from BillingServicesOnTransactionStateChange)
                 ├─ purchasingEvent → Show Processing
-                ├─ purchasedEvent → Grant Content
+                ├─ purchasedEvent → GetTransactionInfo → Check receiptVerificationState
+                │                    ├─ Success → Grant Content
+                │                    └─ Failed/NotDetermined → Do Not Grant
                 ├─ failedEvent → ShowBuyError (then BillingServicesGetBuyProductError)
                 └─ deferredEvent → Show Pending
 ```
@@ -95,6 +104,7 @@ InitializeStore
 - **Purchase Stuck**: Ensure OnTransactionStateChange listener is active before calling BuyProduct
 - **Test Purchases**: Use sandbox/test accounts for development
 - **AutoFinishTransactions**: If enabled in settings, transactions complete automatically after Purchased state
+- **Purchased but verification failed**: Do not grant content. `receiptVerificationState` is the plugin's local validation result and must be `Success`
 
 ## Platform Requirements
 
