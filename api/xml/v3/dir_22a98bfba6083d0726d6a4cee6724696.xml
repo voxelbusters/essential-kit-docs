@@ -2,6 +2,7 @@
 <doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
   <compounddef id="dir_22a98bfba6083d0726d6a4cee6724696" kind="dir">
     <compoundname>/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras</compoundname>
+    <innerfile refid="db/d5e/_age_compliance_mock_data_8cs">AgeComplianceMockData.cs</innerfile>
     <innerfile refid="d6/d1e/_age_range_8cs">AgeRange.cs</innerfile>
     <innerfile refid="de/db0/_age_range_declaration_method_8cs">AgeRangeDeclarationMethod.cs</innerfile>
     <innerfile refid="dc/db8/_extras_error_8cs">ExtrasError.cs</innerfile>

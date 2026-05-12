@@ -160,6 +160,11 @@
     <member refid="d8/d8d/class_voxel_busters_1_1_essential_kit_1_1_address_book_unity_settings_1a5cab0397794ef516fefb6aac7cdd9588" kind="property"><name>DefaultImage</name></member>
     <member refid="d8/d8d/class_voxel_busters_1_1_essential_kit_1_1_address_book_unity_settings_1adca0c22696c7b3ff31a8e142764e3097" kind="function"><name>AddressBookUnitySettings</name></member>
   </compound>
+  <compound refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" kind="class"><name>VoxelBusters::EssentialKit::AgeComplianceMockData</name>
+    <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a96abe0e89d84dbfed2c4b5229d132907" kind="property"><name>AgeRange</name></member>
+    <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a34bc5b92ac4090abfe12b8938bb02d8e" kind="property"><name>AgeRangeDeclarationMethod</name></member>
+    <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a6d9c96369acdda0e643b8a882097c387" kind="function"><name>AgeComplianceMockData</name></member>
+  </compound>
   <compound refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range" kind="struct"><name>VoxelBusters::EssentialKit::AgeRange</name>
     <member refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range_1a6f98147aca1b7780618bec44992a4c70" kind="property"><name>LowerBound</name></member>
     <member refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range_1a23ac64b5780397bb78675bc28d280a5a" kind="property"><name>UpperBound</name></member>
@@ -1816,7 +1821,7 @@
   <compound refid="d4/dc6/interface_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_i_native_utility_interface" kind="interface"><name>VoxelBusters::EssentialKit::ExtrasCore::INativeUtilityInterface</name>
     <member refid="d4/dc6/interface_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_i_native_utility_interface_1a8ed4df28f6455a230665b6de60ce7deb" kind="function"><name>OpenAppStorePage</name></member>
     <member refid="d4/dc6/interface_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_i_native_utility_interface_1abd53881cec85ee7844f85d8f6e785e4a" kind="function"><name>OpenApplicationSettings</name></member>
-    <member refid="d4/dc6/interface_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_i_native_utility_interface_1af28219670acf7a3d9551ebcd9d3afc56" kind="function"><name>RequestInfoForAgeCompliance</name></member>
+    <member refid="d4/dc6/interface_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_i_native_utility_interface_1a79ac99b5257d3ba97e73e07dc4fe70df" kind="function"><name>RequestInfoForAgeCompliance</name></member>
   </compound>
   <compound refid="d3/d92/interface_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_i_native_web_view" kind="interface"><name>VoxelBusters::EssentialKit::WebViewCore::INativeWebView</name>
     <member refid="d3/d92/interface_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_i_native_web_view_1a839c237d636670017563132aa312ce4e" kind="event"><name>OnShow</name></member>
@@ -2616,7 +2621,7 @@
     <member refid="dc/d92/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_native_utility_interface_base_1a4242061ebfccfe0795df636e2e11d60d" kind="function"><name>NativeUtilityInterfaceBase</name></member>
     <member refid="dc/d92/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_native_utility_interface_base_1a8ed4df28f6455a230665b6de60ce7deb" kind="function"><name>OpenAppStorePage</name></member>
     <member refid="dc/d92/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_native_utility_interface_base_1abd53881cec85ee7844f85d8f6e785e4a" kind="function"><name>OpenApplicationSettings</name></member>
-    <member refid="dc/d92/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_native_utility_interface_base_1af28219670acf7a3d9551ebcd9d3afc56" kind="function"><name>RequestInfoForAgeCompliance</name></member>
+    <member refid="dc/d92/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_native_utility_interface_base_1a79ac99b5257d3ba97e73e07dc4fe70df" kind="function"><name>RequestInfoForAgeCompliance</name></member>
   </compound>
   <compound refid="df/d29/class_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_native_web_view_base" kind="class"><name>VoxelBusters::EssentialKit::WebViewCore::NativeWebViewBase</name>
     <member refid="df/d29/class_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_native_web_view_base_1a839c237d636670017563132aa312ce4e" kind="event"><name>OnShow</name></member>
@@ -3074,7 +3079,7 @@
     <member refid="da/df4/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_null_native_utility_interface_1a1fae43adb3bd4418a7911d114e0cbad5" kind="function"><name>NullNativeUtilityInterface</name></member>
     <member refid="da/df4/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_null_native_utility_interface_1a0dcc246601e42834f30eefdbf54de6d6" kind="function"><name>OpenAppStorePage</name></member>
     <member refid="da/df4/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_null_native_utility_interface_1a6ad864c80ed42de8136a6ed6b9d8a5cd" kind="function"><name>OpenApplicationSettings</name></member>
-    <member refid="da/df4/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_null_native_utility_interface_1abc880f4e36826f53b3d4d9cf14b2101d" kind="function"><name>RequestInfoForAgeCompliance</name></member>
+    <member refid="da/df4/class_voxel_busters_1_1_essential_kit_1_1_extras_core_1_1_null_native_utility_interface_1ad4d617ad7a6840a3846d0739a7e672df" kind="function"><name>RequestInfoForAgeCompliance</name></member>
   </compound>
   <compound refid="db/d37/class_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_null_native_web_view" kind="class"><name>VoxelBusters::EssentialKit::WebViewCore::NullNativeWebView</name>
     <member refid="db/d37/class_voxel_busters_1_1_essential_kit_1_1_web_view_core_1_1_null_native_web_view_1a07de4c52bfdb312d58cf08b1355f28fb" kind="variable"><name>m_url</name></member>
@@ -3373,6 +3378,7 @@
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1a3a993880e428db3892cfb14c81d31aaa" kind="variable"><name>m_onConfirmationPromptAction</name></member>
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1a67778c383ee3f540bd6317bb032d0f52" kind="variable"><name>m_isShowingPrompt</name></member>
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1a960312ff47e8327bb4284d558db65ba0" kind="variable"><name>m_storeId</name></member>
+    <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1aa07394b945400132ac6244d685252430" kind="variable"><name>m_confirmationAlertDialog</name></member>
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1abd700c35b8d97cc5605859d1cc457fd8" kind="function"><name>RateMyAppPresenter</name></member>
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1a0d6ffb5532eede471cc23c250599f625" kind="function"><name>IsShowing</name></member>
     <member refid="d1/dc9/class_voxel_busters_1_1_essential_kit_1_1_rate_my_app_presenter_1afdcd94451f571d33a908d6edef898afe" kind="function"><name>Show</name></member>
@@ -3450,14 +3456,6 @@
   <compound refid="de/da4/class_voxel_busters_1_1_core_library_1_1_resources_utility" kind="class"><name>VoxelBusters::CoreLibrary::ResourcesUtility</name>
     <member refid="de/da4/class_voxel_busters_1_1_core_library_1_1_resources_utility_1a5cea750d59fe925f8d9524f0a964207f" kind="function"><name>LoadBuiltinAsset&lt; T &gt;</name></member>
     <member refid="de/da4/class_voxel_busters_1_1_core_library_1_1_resources_utility_1af534011f70545822da0fb8a6a978672e" kind="function"><name>LoadAsset&lt; T &gt;</name></member>
-  </compound>
-  <compound refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client" kind="class"><name>VoxelBusters::CoreLibrary::RestClient</name>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1a7bc39601c07fc17cc9604d3a8852aed3" kind="variable"><name>s_sharedInstance</name></member>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1aa7107c3d433de79ac1f17f64b61e6a7c" kind="property"><name>SharedInstance</name></member>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1ab9b37bd2ec8bb423945e7b78ba7d71f7" kind="function"><name>RestClient</name></member>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1a37bdb867d3e8da7f1bf73afd6439e4c4" kind="function"><name>StartWebRequest&lt; TResult &gt;</name></member>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1a0f913bb566601f1abdf23455866b305e" kind="function"><name>ConvertObjectToBytes&lt; TData &gt;</name></member>
-    <member refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client_1a08cab011d204f0ab16c7a2aa61705f76" kind="function"><name>EscapeUrl</name></member>
   </compound>
   <compound refid="db/db7/class_voxel_busters_1_1_core_library_1_1_runtime_platform_constant" kind="class"><name>VoxelBusters::CoreLibrary::RuntimePlatformConstant</name>
     <member refid="db/db7/class_voxel_busters_1_1_core_library_1_1_runtime_platform_constant_1a18f80bec7cd617836ef4560170725e2d" kind="variable"><name>m_platform</name></member>
@@ -3895,7 +3893,7 @@
     <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a9f050ac2f0aee36f061ec624fc3b8074" kind="function"><name>OpenAppStorePage</name></member>
     <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a0d0ba6f1036c8e9801f520a9f372c470" kind="function"><name>OpenAppStorePage</name></member>
     <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1abc8021a2d00879e17d4d0881eae74599" kind="function"><name>OpenApplicationSettings</name></member>
-    <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a366684af7a96e64d0c3db0bc05410181" kind="function"><name>RequestInfoForAgeCompliance</name></member>
+    <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1ace80b2ceed9a79f93c4596b633408954" kind="function"><name>RequestInfoForAgeCompliance</name></member>
   </compound>
   <compound refid="d2/de9/class_voxel_busters_1_1_essential_kit_1_1_utility_unity_settings" kind="class"><name>VoxelBusters::EssentialKit::UtilityUnitySettings</name>
     <member refid="d2/de9/class_voxel_busters_1_1_essential_kit_1_1_utility_unity_settings_1ad3993addced47486bc6e7f79e098aca3" kind="variable"><name>m_usesAgeComplianceApi</name></member>
@@ -3994,8 +3992,6 @@
     <member refid="dd/d25/class_voxel_busters_1_1_essential_kit_1_1_web_view_unity_settings_1a336579bd5fe8d5a6c406adea5f33d141" kind="variable"><name>m_androidProperties</name></member>
     <member refid="dd/d25/class_voxel_busters_1_1_essential_kit_1_1_web_view_unity_settings_1a43ee530d504628390660ed6ec9f35a11" kind="property"><name>AndroidProperties</name></member>
     <member refid="dd/d25/class_voxel_busters_1_1_essential_kit_1_1_web_view_unity_settings_1a4640c7e5e94f902d0bfff00d49f5b9f6" kind="function"><name>WebViewUnitySettings</name></member>
-  </compound>
-  <compound refid="d6/d6f/namespace_newtonsoft_1_1_json" kind="namespace"><name>Newtonsoft::Json</name>
   </compound>
   <compound refid="d8/dd0/namespace_system" kind="namespace"><name>System</name>
   </compound>
@@ -4181,6 +4177,7 @@
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0ad7c8c85bf79bbe1b7188497c32c3b0ca" kind="enumvalue"><name>Failed</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0a5fdf564f22be6bd901a690f1c5a6d9eb" kind="enumvalue"><name>Restored</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0a4ed71db54748b36eeb398876b0c747ac" kind="enumvalue"><name>Deferred</name></member>
+    <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0aefb216eb79453b9aab85cee34f38c055" kind="enumvalue"><name>Revoked</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0acc61945cbbf46721a053467c395c666f" kind="enumvalue"><name>Refunded</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a4f3b4326b7ed2ed6bcef09c3de8bed8f" kind="enum"><name>CloudSavedDataChangeReasonCode</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a4f3b4326b7ed2ed6bcef09c3de8bed8fa2a200899107848e0a7abe1c33bc628fb" kind="enumvalue"><name>ServerChange</name></member>
@@ -4205,6 +4202,7 @@
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69aadbc6c4d4e7854ca45975acc74205f09" kind="enumvalue"><name>DeclaredByGuardianWithValidId</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a1b39b3d4a8f77c8a712918081812db5a" kind="enumvalue"><name>DeclaredByGuardianWithOther</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a88183b946cc5f0e8c96b2e66e1c74a7e" kind="enumvalue"><name>Unknown</name></member>
+    <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a7599922e28b6009660de5e67f8ce210c" kind="enumvalue"><name>NotApplicable</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1ac8c3af587e9ba7e053fb9d9c3b461723" kind="enum"><name>ExtrasErrorCode</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1ac8c3af587e9ba7e053fb9d9c3b461723a88183b946cc5f0e8c96b2e66e1c74a7e" kind="enumvalue"><name>Unknown</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a2f5d9b001eb542801436a718e63ca16b" kind="enum"><name>GameServicesErrorCode</name></member>
@@ -4907,6 +4905,7 @@
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0ad7c8c85bf79bbe1b7188497c32c3b0ca" kind="enumvalue"><name>Failed</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0a5fdf564f22be6bd901a690f1c5a6d9eb" kind="enumvalue"><name>Restored</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0a4ed71db54748b36eeb398876b0c747ac" kind="enumvalue"><name>Deferred</name></member>
+    <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0aefb216eb79453b9aab85cee34f38c055" kind="enumvalue"><name>Revoked</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0acc61945cbbf46721a053467c395c666f" kind="enumvalue"><name>Refunded</name></member>
   </compound>
   <compound refid="de/d8f/_buy_product_options_8cs" kind="file"><name>BuyProductOptions.cs</name>
@@ -4979,6 +4978,8 @@
   </compound>
   <compound refid="d5/d4b/_essential_kit_manager_8cs" kind="file"><name>EssentialKitManager.cs</name>
   </compound>
+  <compound refid="db/d5e/_age_compliance_mock_data_8cs" kind="file"><name>AgeComplianceMockData.cs</name>
+  </compound>
   <compound refid="d6/d1e/_age_range_8cs" kind="file"><name>AgeRange.cs</name>
   </compound>
   <compound refid="de/db0/_age_range_declaration_method_8cs" kind="file"><name>AgeRangeDeclarationMethod.cs</name>
@@ -4993,6 +4994,7 @@
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69aadbc6c4d4e7854ca45975acc74205f09" kind="enumvalue"><name>DeclaredByGuardianWithValidId</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a1b39b3d4a8f77c8a712918081812db5a" kind="enumvalue"><name>DeclaredByGuardianWithOther</name></member>
     <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a88183b946cc5f0e8c96b2e66e1c74a7e" kind="enumvalue"><name>Unknown</name></member>
+    <member refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a7599922e28b6009660de5e67f8ce210c" kind="enumvalue"><name>NotApplicable</name></member>
   </compound>
   <compound refid="dc/db8/_extras_error_8cs" kind="file"><name>ExtrasError.cs</name>
   </compound>

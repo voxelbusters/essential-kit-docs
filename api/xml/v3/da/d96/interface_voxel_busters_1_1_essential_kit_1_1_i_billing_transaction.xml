@@ -160,7 +160,7 @@
 <para>The receipt associated with this transaction. </para>
         </briefdescription>
         <detaileddescription>
-<para><simplesect kind="note"><para>This is same as PurchaseToken on Android and on iOS this will be null (as starting from StoreKit2, server side validation isn&apos;t required and verifyReceipt endpoint is deprecated.) </para>
+<para><simplesect kind="note"><para>This is same as PurchaseToken on Android and on iOS this will be jwsReceipt. </para>
 </simplesect>
 </para>
         </detaileddescription>

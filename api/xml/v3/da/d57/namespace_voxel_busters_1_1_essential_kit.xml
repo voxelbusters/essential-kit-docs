@@ -11,6 +11,7 @@
     <innerclass refid="d6/de4/class_voxel_busters_1_1_essential_kit_1_1_address_book_read_contacts_result" prot="public">VoxelBusters::EssentialKit::AddressBookReadContactsResult</innerclass>
     <innerclass refid="db/d1b/class_voxel_busters_1_1_essential_kit_1_1_address_book_request_contacts_access_result" prot="public">VoxelBusters::EssentialKit::AddressBookRequestContactsAccessResult</innerclass>
     <innerclass refid="d8/d8d/class_voxel_busters_1_1_essential_kit_1_1_address_book_unity_settings" prot="public">VoxelBusters::EssentialKit::AddressBookUnitySettings</innerclass>
+    <innerclass refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" prot="public">VoxelBusters::EssentialKit::AgeComplianceMockData</innerclass>
     <innerclass refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range" prot="public">VoxelBusters::EssentialKit::AgeRange</innerclass>
     <innerclass refid="d6/d61/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog" prot="public">VoxelBusters::EssentialKit::AlertDialog</innerclass>
     <innerclass refid="d1/d29/class_voxel_busters_1_1_essential_kit_1_1_alert_dialog_builder" prot="public">VoxelBusters::EssentialKit::AlertDialogBuilder</innerclass>
@@ -1141,8 +1142,17 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
+        <enumvalue id="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0aefb216eb79453b9aab85cee34f38c055" prot="public">
+          <name>Revoked</name>
+          <briefdescription>
+<para>This transaction was revoked either due to refund or removed from family sharing access. You can restrict/remove associated item. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
         <enumvalue id="da/d57/namespace_voxel_busters_1_1_essential_kit_1a8eceb4dea76715613fe03408958c7da0acc61945cbbf46721a053467c395c666f" prot="public">
           <name>Refunded</name>
+          <initializer>= Revoked</initializer>
           <briefdescription>
 <para>This transaction was refunded back to the user. You can restrict/remove associated item. </para>
           </briefdescription>
@@ -1156,7 +1166,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/BillingServices/BillingTransactionState.cs" line="11" column="11" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/BillingServices/BillingTransactionState.cs" bodystart="12" bodyend="32"/>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/BillingServices/BillingTransactionState.cs" line="11" column="11" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/BillingServices/BillingTransactionState.cs" bodystart="12" bodyend="36"/>
       </memberdef>
       <memberdef kind="enum" id="da/d57/namespace_voxel_busters_1_1_essential_kit_1a4f3b4326b7ed2ed6bcef09c3de8bed8f" prot="public" static="no" strong="yes">
         <type></type>
@@ -1358,6 +1368,14 @@
           <detaileddescription>
           </detaileddescription>
         </enumvalue>
+        <enumvalue id="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69a7599922e28b6009660de5e67f8ce210c" prot="public">
+          <name>NotApplicable</name>
+          <briefdescription>
+<para>The age range declaration is not applicable. </para>
+          </briefdescription>
+          <detaileddescription>
+          </detaileddescription>
+        </enumvalue>
         <briefdescription>
 <para>The age range declaration method. </para>
         </briefdescription>
@@ -1365,7 +1383,7 @@
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeRangeDeclarationMethod.cs" line="6" column="11" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeRangeDeclarationMethod.cs" bodystart="7" bodyend="57"/>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeRangeDeclarationMethod.cs" line="6" column="11" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeRangeDeclarationMethod.cs" bodystart="7" bodyend="62"/>
       </memberdef>
       <memberdef kind="enum" id="da/d57/namespace_voxel_busters_1_1_essential_kit_1ac8c3af587e9ba7e053fb9d9c3b461723" prot="public" static="no" strong="yes">
         <type></type>

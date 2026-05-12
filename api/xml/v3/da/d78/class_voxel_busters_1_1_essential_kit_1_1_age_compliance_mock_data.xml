@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<doxygen xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="compound.xsd" version="1.12.0" xml:lang="en-US">
+  <compounddef id="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" kind="class" language="C#" prot="public">
+    <compoundname>VoxelBusters::EssentialKit::AgeComplianceMockData</compoundname>
+    <sectiondef kind="property">
+      <memberdef kind="property" id="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a96abe0e89d84dbfed2c4b5229d132907" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="no" privatesettable="yes" protectedsettable="no">
+        <type><ref refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range" kindref="compound">AgeRange</ref></type>
+        <definition>AgeRange AgeRange</definition>
+        <argsstring></argsstring>
+        <name>AgeRange</name>
+        <qualifiedname>VoxelBusters.EssentialKit.AgeComplianceMockData.AgeRange</qualifiedname>
+        <briefdescription>
+<para>The age range to mock. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" line="11" column="25" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" bodystart="11" bodyend="11"/>
+      </memberdef>
+      <memberdef kind="property" id="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a34bc5b92ac4090abfe12b8938bb02d8e" prot="public" static="no" readable="no" writable="no" gettable="yes" privategettable="no" protectedgettable="no" settable="no" privatesettable="yes" protectedsettable="no">
+        <type><ref refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69" kindref="member">AgeRangeDeclarationMethod</ref></type>
+        <definition>AgeRangeDeclarationMethod AgeRangeDeclarationMethod</definition>
+        <argsstring></argsstring>
+        <name>AgeRangeDeclarationMethod</name>
+        <qualifiedname>VoxelBusters.EssentialKit.AgeComplianceMockData.AgeRangeDeclarationMethod</qualifiedname>
+        <briefdescription>
+<para>The age range declaration method to mock. </para>
+        </briefdescription>
+        <detaileddescription>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" line="16" column="42" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" bodystart="16" bodyend="16"/>
+      </memberdef>
+    </sectiondef>
+    <sectiondef kind="public-func">
+      <memberdef kind="function" id="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a6d9c96369acdda0e643b8a882097c387" prot="public" static="no" const="no" explicit="no" inline="yes" virt="non-virtual">
+        <type></type>
+        <definition>AgeComplianceMockData</definition>
+        <argsstring>(AgeRange ageRange, AgeRangeDeclarationMethod ageRangeDeclarationMethod)</argsstring>
+        <name>AgeComplianceMockData</name>
+        <qualifiedname>VoxelBusters.EssentialKit.AgeComplianceMockData.AgeComplianceMockData</qualifiedname>
+        <param>
+          <type><ref refid="d2/db3/struct_voxel_busters_1_1_essential_kit_1_1_age_range" kindref="compound">AgeRange</ref></type>
+          <declname>ageRange</declname>
+        </param>
+        <param>
+          <type><ref refid="da/d57/namespace_voxel_busters_1_1_essential_kit_1adbe9d4b16a5ad3ffafd28a68e28fcd69" kindref="member">AgeRangeDeclarationMethod</ref></type>
+          <declname>ageRangeDeclarationMethod</declname>
+        </param>
+        <briefdescription>
+<para>Creates a new instance of the <ref refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" kindref="compound">AgeComplianceMockData</ref> class. </para>
+        </briefdescription>
+        <detaileddescription>
+<para><parameterlist kind="param"><parameteritem>
+<parameternamelist>
+<parametername>ageRange</parametername>
+</parameternamelist>
+<parameterdescription>
+</parameterdescription>
+</parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>ageRangeDeclarationMethod</parametername>
+</parameternamelist>
+<parameterdescription>
+</parameterdescription>
+</parameteritem>
+</parameterlist>
+</para>
+        </detaileddescription>
+        <inbodydescription>
+        </inbodydescription>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" line="24" column="16" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" bodystart="24" bodyend="28"/>
+      </memberdef>
+    </sectiondef>
+    <briefdescription>
+<para>The <ref refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" kindref="compound">AgeComplianceMockData</ref> class helps mocking the age range of the user and other which are helpful in the age compliance process testing. </para>
+    </briefdescription>
+    <detaileddescription>
+    </detaileddescription>
+    <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" line="6" column="11" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/AgeComplianceMockData.cs" bodystart="7" bodyend="29"/>
+    <listofallmembers>
+      <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a6d9c96369acdda0e643b8a882097c387" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::AgeComplianceMockData</scope><name>AgeComplianceMockData</name></member>
+      <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a96abe0e89d84dbfed2c4b5229d132907" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::AgeComplianceMockData</scope><name>AgeRange</name></member>
+      <member refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data_1a34bc5b92ac4090abfe12b8938bb02d8e" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::AgeComplianceMockData</scope><name>AgeRangeDeclarationMethod</name></member>
+    </listofallmembers>
+  </compounddef>
+</doxygen>

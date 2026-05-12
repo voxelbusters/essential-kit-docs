@@ -169,10 +169,10 @@
         </inbodydescription>
         <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" line="132" column="28" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" bodystart="132" bodyend="142"/>
       </memberdef>
-      <memberdef kind="function" id="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a366684af7a96e64d0c3db0bc05410181" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
+      <memberdef kind="function" id="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1ace80b2ceed9a79f93c4596b633408954" prot="public" static="yes" const="no" explicit="no" inline="yes" virt="non-virtual">
         <type>void</type>
         <definition>static void RequestInfoForAgeCompliance</definition>
-        <argsstring>(RequestInfoForAgeComplianceOptions options, EventCallback&lt; InfoForAgeCompliance &gt; onComplete)</argsstring>
+        <argsstring>(RequestInfoForAgeComplianceOptions options, EventCallback&lt; InfoForAgeCompliance &gt; onComplete, AgeComplianceMockData mockData=null)</argsstring>
         <name>RequestInfoForAgeCompliance</name>
         <qualifiedname>VoxelBusters.EssentialKit.Utilities.RequestInfoForAgeCompliance</qualifiedname>
         <param>
@@ -182,6 +182,11 @@
         <param>
           <type>EventCallback&lt; <ref refid="d9/db2/class_voxel_busters_1_1_essential_kit_1_1_info_for_age_compliance" kindref="compound">InfoForAgeCompliance</ref> &gt;</type>
           <declname>onComplete</declname>
+        </param>
+        <param>
+          <type><ref refid="da/d78/class_voxel_busters_1_1_essential_kit_1_1_age_compliance_mock_data" kindref="compound">AgeComplianceMockData</ref></type>
+          <declname>mockData</declname>
+          <defval>null</defval>
         </param>
         <briefdescription>
 <para>Requests info for age compliance. </para>
@@ -203,12 +208,20 @@
 <para>A callback that will be invoked when the request is completed with the result.</para>
 </parameterdescription>
 </parameteritem>
+<parameteritem>
+<parameternamelist>
+<parametername>mockData</parametername>
+</parameternamelist>
+<parameterdescription>
+<para>Mock data to be used for testing. Pass null to use real data.</para>
+</parameterdescription>
+</parameteritem>
 </parameterlist>
 </para>
         </detaileddescription>
         <inbodydescription>
         </inbodydescription>
-        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" line="150" column="28" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" bodystart="150" bodyend="166"/>
+        <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" line="151" column="28" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" bodystart="151" bodyend="167"/>
         <references refid="d2/de9/class_voxel_busters_1_1_essential_kit_1_1_utility_unity_settings_1a6aadd06f79b620618e1b41a625006b42" compoundref="d6/db2/_utility_unity_settings_8cs" startline="30">UtilityUnitySettings.UsesAgeComplianceApi</references>
       </memberdef>
     </sectiondef>
@@ -217,14 +230,14 @@
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
-    <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" line="16" column="26" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" bodystart="17" bodyend="169"/>
+    <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" line="16" column="26" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Extras/Utilities.cs" bodystart="17" bodyend="170"/>
     <listofallmembers>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a85a289b5f583bd3697c417a1861c4278" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>Initialize</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1abc8021a2d00879e17d4d0881eae74599" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>OpenApplicationSettings</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a4762977ab68072fc0ad870c3b4674996" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>OpenAppStorePage</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a9f050ac2f0aee36f061ec624fc3b8074" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>OpenAppStorePage</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a0d0ba6f1036c8e9801f520a9f372c470" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>OpenAppStorePage</name></member>
-      <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a366684af7a96e64d0c3db0bc05410181" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>RequestInfoForAgeCompliance</name></member>
+      <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1ace80b2ceed9a79f93c4596b633408954" prot="public" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>RequestInfoForAgeCompliance</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1aa7ad7258768eea02f2017a87294ca86a" prot="private" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>s_nativeInterface</name></member>
       <member refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1ac6d51524de9997f62949366e65c8424d" prot="private" virt="non-virtual"><scope>VoxelBusters::EssentialKit::Utilities</scope><name>s_settings</name></member>
     </listofallmembers>

@@ -35,7 +35,7 @@
         <inbodydescription>
         </inbodydescription>
         <location file="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Setup/UtilityUnitySettings.cs" line="30" column="21" bodyfile="/Volumes/Work/Projects/Products/AssetStore/Cross Platform Essential Kit/UnityProject/Assets/Plugins/VoxelBusters/EssentialKit/Runtime/Core/Setup/UtilityUnitySettings.cs" bodystart="30" bodyend="-1"/>
-        <referencedby refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a366684af7a96e64d0c3db0bc05410181" compoundref="d8/d16/_utilities_8cs" startline="150" endline="166">Utilities.RequestInfoForAgeCompliance</referencedby>
+        <referencedby refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1ace80b2ceed9a79f93c4596b633408954" compoundref="d8/d16/_utilities_8cs" startline="151" endline="167">Utilities.RequestInfoForAgeCompliance</referencedby>
       </memberdef>
     </sectiondef>
     <sectiondef kind="public-func">

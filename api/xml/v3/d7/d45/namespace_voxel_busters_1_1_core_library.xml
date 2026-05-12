@@ -64,7 +64,6 @@
     <innerclass refid="db/dfc/class_voxel_busters_1_1_core_library_1_1_read_only_attribute" prot="public">VoxelBusters::CoreLibrary::ReadOnlyAttribute</innerclass>
     <innerclass refid="dd/ddd/class_voxel_busters_1_1_core_library_1_1_reflection_utility" prot="public">VoxelBusters::CoreLibrary::ReflectionUtility</innerclass>
     <innerclass refid="de/da4/class_voxel_busters_1_1_core_library_1_1_resources_utility" prot="public">VoxelBusters::CoreLibrary::ResourcesUtility</innerclass>
-    <innerclass refid="db/d9b/class_voxel_busters_1_1_core_library_1_1_rest_client" prot="package">VoxelBusters::CoreLibrary::RestClient</innerclass>
     <innerclass refid="db/db7/class_voxel_busters_1_1_core_library_1_1_runtime_platform_constant" prot="public">VoxelBusters::CoreLibrary::RuntimePlatformConstant</innerclass>
     <innerclass refid="df/da5/class_voxel_busters_1_1_core_library_1_1_runtime_platform_constant_set" prot="public">VoxelBusters::CoreLibrary::RuntimePlatformConstantSet</innerclass>
     <innerclass refid="dc/d87/class_voxel_busters_1_1_core_library_1_1_runtime_platform_constant_utility" prot="public">VoxelBusters::CoreLibrary::RuntimePlatformConstantUtility</innerclass>

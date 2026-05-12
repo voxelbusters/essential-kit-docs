@@ -55,7 +55,7 @@
       </memberdef>
     </sectiondef>
     <briefdescription>
-<para>The <ref refid="dd/d41/class_voxel_busters_1_1_essential_kit_1_1_request_info_for_age_compliance_options" kindref="compound">RequestInfoForAgeComplianceOptions</ref> can be used to provide additional info to the <ref refid="d7/d34/class_voxel_busters_1_1_essential_kit_1_1_utilities_1a366684af7a96e64d0c3db0bc05410181" kindref="member">Utilities.RequestInfoForAgeCompliance(RequestInfoForAgeComplianceOptions, EventCallback&lt;InfoForAgeCompliance&gt;)</ref> </para>
+<para>The <ref refid="dd/d41/class_voxel_busters_1_1_essential_kit_1_1_request_info_for_age_compliance_options" kindref="compound">RequestInfoForAgeComplianceOptions</ref> can be used to provide additional info to the Utilities.RequestInfoForAgeCompliance(RequestInfoForAgeComplianceOptions, EventCallback&lt;InfoForAgeCompliance&gt;) </para>
     </briefdescription>
     <detaileddescription>
     </detaileddescription>
