@@ -252,7 +252,7 @@ if (product != null)
 
 ## 8. Optional: Receipt Verification
 
-If you previously sent receipts to a server, keep doing it with the new API. Essential Kit performs local verification automatically; for server-side verification see `tutorials/v3/features/billing-services/usage.md#server-side-receipt-verification`.
+If you previously sent receipts to a server, keep doing it with the new API. Essential Kit performs local verification automatically; for server-side verification, turn off **Auto Finish Transactions** and see `tutorials/v3/features/billing-services/usage.md#server-side-receipt-verification`.
 
 ```csharp
 private void HandleTransactions(BillingServicesTransactionStateChangeResult result)
@@ -264,11 +264,12 @@ private void HandleTransactions(BillingServicesTransactionStateChangeResult resu
 
         SendReceiptToServer(transaction.Receipt, isValid =>
         {
-            if (isValid && transaction.Product != null)
-            {
-                GrantReward(transaction.Product);
-            }
+            // Do not finish a rejected purchase: on Android that would consume it
+            if (!isValid || transaction.Product == null)
+                return;
 
+            transaction.ReceiptVerificationState = BillingReceiptVerificationState.Success;
+            GrantReward(transaction.Product);
             BillingServices.FinishTransactions(new[] { transaction });
         });
     }

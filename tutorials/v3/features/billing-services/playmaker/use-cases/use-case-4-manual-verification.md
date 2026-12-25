@@ -76,7 +76,7 @@ Add coins/currency to user account
 
 ### 7. State: FinishTransaction
 **Action:** BillingServicesFinishTransactions
-- **Inputs:** set `transactionIds` array to include `transactionId` (or leave empty to finish all cached/pending transactions)
+- **Inputs:** set `transactionIds` array to include `transactionId` (do not leave it empty: that finishes all cached/pending transactions, and Android consumes the ones that failed verification)
 
 ## Verification Flow
 ```
@@ -88,8 +88,8 @@ Purchase → Purchased State
                          ├─ Valid → SetVerificationState(Success)
                          │          └─ Grant Content
                          │              └─ FinishTransactions
-                         └─ Invalid → SetVerificationState(Failed)
-                                      └─ Don't Grant Content
+                         └─ Invalid → Don't Grant Content
+                                      └─ Don't Finish (Android would consume the purchase)
 ```
 
 ## Common Issues
@@ -106,7 +106,7 @@ Purchase → Purchased State
 2. **Require Local Verification Too**: If `receiptVerificationState` is not `Success`, do not proceed
 3. **Use User Tags**: Link purchases to accounts to prevent fraud
 4. **Log Verification**: Track all receipt validations for audit
-5. **Handle Failures**: Decide policy for failed verifications (refund vs block)
+5. **Handle Failures**: Do not finish a rejected transaction. It is delivered again later, and Google refunds it after three days
 
 ## When to Use Manual Verification
 

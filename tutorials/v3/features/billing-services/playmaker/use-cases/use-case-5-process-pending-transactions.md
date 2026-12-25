@@ -14,7 +14,7 @@ Handle unfinished transactions on app launch (or after a network retry) when you
 | BillingServicesInitializeStore | Ensure billing is initialized |
 | BillingServicesGetTransactions | Cache pending transactions + get `transactionCount` |
 | BillingServicesGetTransactionInfo | Read `transactionId` + `receipt` for each pending item |
-| BillingServicesSetReceiptVerificationState | Set verification result from your server (`Success` / `Failed`) |
+| BillingServicesSetReceiptVerificationState | Set `Success` once your server has accepted the receipt |
 | BillingServicesFinishTransactions | Finish verified transactions so they leave the queue |
 
 ## Variables Needed
@@ -46,9 +46,8 @@ Loop `transactionIndex = 0..transactionCount-1`:
      - Grant content (idempotent: don’t double-grant)
      - `BillingServicesFinishTransactions` with `transactionIds = [transactionId]`
    - **Rejected / invalid**:
-     - `BillingServicesSetReceiptVerificationState(transactionId, Failed)`
      - Don’t grant content
-     - Finish or keep in queue based on your policy (retry later vs clear immediately)
+     - Don’t finish the transaction. On Android, finishing it would consume the purchase. It stays in the queue, so your server can check it again later
 
 ## Notes
 - `BillingServicesGetTransactions` should already represent the unfinished purchased queue, so you normally do not need extra filtering for transaction states here.

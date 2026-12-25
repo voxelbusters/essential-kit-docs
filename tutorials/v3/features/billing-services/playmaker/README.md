@@ -16,7 +16,9 @@ Build an in-app store UI, purchase products, and restore eligible purchases usin
 
 ## AutoFinishTransactions
 - **ON (default):** simplest flow. Grant content only when `purchasedEvent` has `receiptVerificationState == Success`. No manual finishing needed.
-- **OFF (advanced):** required for server-side receipt verification. Verify `receipt` from `BillingServicesGetTransactionInfo`, then call `BillingServicesSetReceiptVerificationState(transactionId, Success/Failed)` and finish with `BillingServicesFinishTransactions`.
+- **OFF (advanced):** required for server-side receipt verification. Verify `receipt` from `BillingServicesGetTransactionInfo`, then:
+  - **Accepted by your server:** call `BillingServicesSetReceiptVerificationState(transactionId, Success)`, grant the content and finish with `BillingServicesFinishTransactions`.
+  - **Rejected by your server:** do not grant content and do not finish the transaction. On Android, finishing it would consume the purchase.
 
 ## Use cases
 Start here: `use-cases/README.md`

@@ -482,7 +482,7 @@ When a purchase completes, the transaction enters a "pending" state in the platf
 
 Only needed when **Auto Finish Transactions** is disabled (server verification scenarios).
 
-With manual processing, transactions remain in Essential Kit's internal queue until you call `FinishTransactions()`. Cache the `IBillingTransaction` you receive (either directly from the purchase callback or by calling `GetTransactions()`), send its receipt data to your backend, update `VerificationState`, and only then finish the transaction. Essential Kit handles local verification by default and provides these hooks so you can layer remote verification on top.
+With manual processing, transactions remain in Essential Kit's internal queue until you call `FinishTransactions()`. Cache the `IBillingTransaction` you receive (either directly from the purchase callback or by calling `GetTransactions()`), send its receipt data to your backend, and finish the transaction only after your backend has accepted it. Essential Kit handles local verification by default and provides these hooks so you can layer remote verification on top.
 
 ### Processing Pending Transactions
 
@@ -527,7 +527,7 @@ void ProcessPendingTransactions()
 
 The following helper reuses the `_pendingTransactions` dictionary defined above.
 
-Trigger a completion method once your backend confirms the receipt status. Update `VerificationState`, grant content when appropriate, then finish the transaction.
+Trigger a completion method once your backend has answered. If it accepts the receipt, set `ReceiptVerificationState` to `Success`, grant the content, then finish the transaction. If it rejects the receipt, grant nothing and leave the transaction unfinished.
 
 ```csharp
 void OnServerVerificationComplete(string transactionId, bool isValid)
@@ -535,18 +535,32 @@ void OnServerVerificationComplete(string transactionId, bool isValid)
     if (!_pendingTransactions.TryGetValue(transactionId, out var transaction))
         return;
 
-    transaction.ReceiptVerificationState = isValid
-        ? BillingReceiptVerificationState.Success
-        : BillingReceiptVerificationState.Failed;
+    _pendingTransactions.Remove(transactionId);
 
-    if (transaction.ReceiptVerificationState == BillingReceiptVerificationState.Success)
-        Debug.Log($"Grant content for {transaction.Product.Id}");
+    if (!isValid)
+    {
+        // Do not finish it: on Android that would consume the purchase
+        Debug.LogWarning($"Server rejected transaction {transactionId}, left unfinished");
+        return;
+    }
+
+    // Set this before finishing: on Android any other state consumes the purchase
+    transaction.ReceiptVerificationState = BillingReceiptVerificationState.Success;
+    Debug.Log($"Grant content for {transaction.Product.Id}");
 
     BillingServices.FinishTransactions(new[] { transaction });
-    _pendingTransactions.Remove(transactionId);
-    Debug.Log($"Finished transaction {transactionId} with verification {transaction.ReceiptVerificationState}");
+    Debug.Log($"Finished transaction {transactionId}");
 }
 ```
+
+{% hint style="danger" %}
+**Never finish a purchase that your server rejected.** On Android, `FinishTransactions()` consumes every purchase whose `ReceiptVerificationState` is not `Success`, even a non-consumable. After one wrong answer from your server, the player has paid and lost the purchase.
+{% endhint %}
+
+* An unfinished purchase is delivered again through `OnTransactionStateChange`, at the latest on the next app launch, so your server can check it again. The same happens when your server does not answer.
+* Google refunds a purchase that stays unfinished for three days. Until then `IsProductPurchased()` returns true for it on Android, so rely on your server's answer. The App Store does not refund it, and keeps delivering it.
+* Save the `transaction.Id` of every purchase you granted, and grant each one only once.
+* Do not acknowledge or consume the purchase on your server. Android does not deliver an acknowledged purchase again, so it is lost if the server's answer does not reach the game.
 
 ### Receipt Data for Verification
 

@@ -49,7 +49,7 @@ Loop `transactionIndex = 0..restoredCount-1`:
 - If verification failed, do not restore the entitlement
 
 ### 7. FinishRestore
-Run `BillingServicesFinishTransactions` (either finish all cached/pending, or only the restored IDs you collected).
+Run `BillingServicesFinishTransactions` with only the restored IDs that have `receiptVerificationState == Success`. On Android, finishing a purchase that failed verification consumes it.
 
 ## Notes
 - Consumables are not restorable (by design).
