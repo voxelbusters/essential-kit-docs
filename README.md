@@ -19,12 +19,14 @@ Run: `bash push-api-docs.sh`
 3. **Regenerate API docs**
    - Deletes/recreates `api/docs`
    - Runs `doxygen` using `api/Doxyfile` (output under `api/docs`)
-4. **Commit + push to `origin master` (only if changed)**
+4. **Commit to `master` (only if changed)**
    - `api/docs`
    - `tutorials/v3`
-5. **Publish to GitHub Pages**
-   - Checks out `api-github-pages`
-   - Copies `api/docs/*` from `master` into the branch root
-   - Commits + pushes to `origin api-github-pages` (only if changed)
-6. **Cleanup**
-   - Switches back to `master`
+5. **Commit to `api-github-pages` (only if changed)**
+   - Copies `api/docs/*` into the root of that branch
+   - Uses a temporary worktree, so your checkout stays on `master`
+6. **Push**
+   - Shows the commits that are not pushed yet and asks before it pushes
+   - Pushes both branches together, or none
+
+It stops at the first error. Nothing is pushed before you answer `y`.

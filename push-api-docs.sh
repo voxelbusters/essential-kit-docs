@@ -13,8 +13,9 @@ Publishes updated API docs to the `api-github-pages` branch (GitHub Pages) and s
 Runs in the `Docs` repo:
   1) Sync PlayMaker docs -> tutorials/v3/features/**/playmaker
   2) Run Doxygen -> api/docs
-  3) Commit+push to origin/master (if changed)
-  4) Copy api/docs/* to api-github-pages branch root and push (if changed)
+  3) Commit to master (if changed)
+  4) Copy api/docs/* to api-github-pages branch root and commit (if changed)
+  5) Show the unpushed commits, ask, then push both branches
 EOF
 }
 
@@ -39,8 +40,6 @@ target_branch="api-github-pages"
 # Folders (relative to Docs repo root)
 api_folder="api"
 docs_folder_from_root="api/docs"
-
-target_folder="."
 
 sync_playmaker_script="$docs_repo_root/sync-playmaker-docs.sh"
 
@@ -69,30 +68,28 @@ rm -rf "$docs_repo_root/$docs_folder_from_root"
 mkdir -p "$docs_repo_root/$docs_folder_from_root"
 (cd "$docs_repo_root/$api_folder" && doxygen Doxyfile)
 
-step "Committing and pushing updates to $master_branch (if changed)"
+step "Committing updates to $master_branch (if changed)"
 git_docs add "$docs_folder_from_root" "tutorials/v3"
 if git_docs diff --cached --quiet; then
   echo "No changes to commit on $master_branch."
 else
   git_docs commit -m "chore: update API docs + sync PlayMaker tutorials"
-  git_docs push origin "$master_branch"
 fi
 
-step "Publishing API docs to $target_branch"
-git_docs checkout "$target_branch"
-
+step "Copying API docs to $target_branch"
+# A separate worktree, so that this repo stays on $master_branch even when a step fails.
 temp_folder="$(mktemp -d)"
 cleanup() {
-  rm -rf "$temp_folder"
+  git_docs worktree remove --force "$temp_folder" 2>/dev/null || rm -rf "$temp_folder"
 }
 trap cleanup EXIT
 
-git -C "$docs_repo_root" --work-tree="$temp_folder" checkout "$master_branch" -- "$docs_folder_from_root/"
+git_docs worktree add "$temp_folder" "$target_branch"
 
 # Loop through subfolders of api/docs and mirror them to the branch root.
-find "$temp_folder/$docs_folder_from_root" -mindepth 1 -maxdepth 1 -type d | while read -r sub_folder; do
+find "$docs_repo_root/$docs_folder_from_root" -mindepth 1 -maxdepth 1 -type d | while read -r sub_folder; do
   sub_folder_name="$(basename "$sub_folder")"
-  target_sub_folder="$docs_repo_root/$target_folder/$sub_folder_name"
+  target_sub_folder="$temp_folder/$sub_folder_name"
 
   if [[ -d "$target_sub_folder" ]]; then
     rm -rf "$target_sub_folder"
@@ -103,13 +100,24 @@ find "$temp_folder/$docs_folder_from_root" -mindepth 1 -maxdepth 1 -type d | whi
   cp -r "$sub_folder/." "$target_sub_folder"
 done
 
-git_docs add "$target_folder"
-if git_docs diff --cached --quiet; then
+git -C "$temp_folder" add .
+if git -C "$temp_folder" diff --cached --quiet; then
   echo "No changes to commit on $target_branch."
 else
-  git_docs commit -m "chore: update GitHub Pages API docs"
-  git_docs push origin "$target_branch"
+  git -C "$temp_folder" commit -m "chore: update GitHub Pages API docs"
 fi
 
-git_docs checkout "$master_branch"
-step "Done (back on $master_branch)"
+step "Commits to push"
+for branch in "$master_branch" "$target_branch"; do
+  echo "$branch:"
+  git_docs --no-pager log --oneline "origin/$branch..$branch"
+done
+
+read -r -p "Push both branches to origin? [y/N] " answer || answer=""
+if [[ "$answer" != "y" && "$answer" != "Y" ]]; then
+  echo "Nothing was pushed. The commits are kept; run this script again to push them."
+  exit 1
+fi
+
+git_docs push --atomic origin "$master_branch" "$target_branch"
+step "Done"
