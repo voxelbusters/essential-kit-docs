@@ -140,51 +140,51 @@ description: List of available features in Essential Kit (V3)
 
 
 
-{% content-ref url="/broken/pages/-MJnxKkfyTW3RfTt0cKm" %}
-[Broken link](/broken/pages/-MJnxKkfyTW3RfTt0cKm)
+{% content-ref url="features/address-book/" %}
+[address-book](features/address-book/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxN9neCaHHjfhkVv3" %}
-[Broken link](/broken/pages/-MJnxN9neCaHHjfhkVv3)
+{% content-ref url="features/billing-services/" %}
+[billing-services](features/billing-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxPztvxkvbmPzUCwn" %}
-[Broken link](/broken/pages/-MJnxPztvxkvbmPzUCwn)
+{% content-ref url="features/cloud-services/" %}
+[cloud-services](features/cloud-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MLDDc2B_FmZxqCGyVfW" %}
-[Broken link](/broken/pages/-MLDDc2B_FmZxqCGyVfW)
+{% content-ref url="features/deep-link-services/" %}
+[deep-link-services](features/deep-link-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxSpH0GMGuIG3eQIJ" %}
-[Broken link](/broken/pages/-MJnxSpH0GMGuIG3eQIJ)
+{% content-ref url="features/game-services/" %}
+[game-services](features/game-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxVQEAfCyxAe3uzcF" %}
-[Broken link](/broken/pages/-MJnxVQEAfCyxAe3uzcF)
+{% content-ref url="features/media-services/" %}
+[media-services](features/media-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnx_SW03I4jVOWHRGb" %}
-[Broken link](/broken/pages/-MJnx_SW03I4jVOWHRGb)
+{% content-ref url="features/native-ui/" %}
+[native-ui](features/native-ui/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxdRRY0nQedEknT1B" %}
-[Broken link](/broken/pages/-MJnxdRRY0nQedEknT1B)
+{% content-ref url="features/network-services/" %}
+[network-services](features/network-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MLDBl4B0KCr3y8npdjY" %}
-[Broken link](/broken/pages/-MLDBl4B0KCr3y8npdjY)
+{% content-ref url="features/notification-services/" %}
+[notification-services](features/notification-services/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxgTP9bn8cpcpQifH" %}
-[Broken link](/broken/pages/-MJnxgTP9bn8cpcpQifH)
+{% content-ref url="features/rate-my-app/" %}
+[rate-my-app](features/rate-my-app/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxi--unGsRXK9PxzK" %}
-[Broken link](/broken/pages/-MJnxi--unGsRXK9PxzK)
+{% content-ref url="features/sharing/" %}
+[sharing](features/sharing/)
 {% endcontent-ref %}
 
-{% content-ref url="/broken/pages/-MJnxkDONB9qdLoQ38zU" %}
-[Broken link](/broken/pages/-MJnxkDONB9qdLoQ38zU)
+{% content-ref url="features/web-view/" %}
+[web-view](features/web-view/)
 {% endcontent-ref %}
 

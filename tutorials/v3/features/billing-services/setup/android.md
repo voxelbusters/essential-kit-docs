@@ -12,7 +12,7 @@ To enable billing on Android, you first need to upload your app to play store in
 
 Once after uploading the app and publish in any of the tracks, you will get an option to add in-app products.
 
-![Create in-app product from Monetise -> Products -> In-App products](/broken/files/-MJs-ILYhxsXnmilJvy9)
+![Create in-app product from Monetise -> Products -> In-App products](../../../.gitbook/assets/BillingServicesInAppAndroidCreate.gif)
 
 <figure><img src="../../../.gitbook/assets/android-platform-identifiers.jpg" alt=""><figcaption><p>Identifiers you need to fill for Platform Id's in Essential Kit</p></figcaption></figure>
 
@@ -22,7 +22,7 @@ Once after uploading the app and publish in any of the tracks, you will get an o
 
 ###
 
-![Public key needs to be set in Billing Services under Android in Essential Kit Settings](/broken/files/-MJs1RyWYg__CI0uuILK)
+![Public key needs to be set in Billing Services under Android in Essential Kit Settings](../../../.gitbook/assets/BillingServicesInAppAndroidPublicKey.png)
 
 {% hint style="info" %}
 Public key is used internally by the plugin to validate a purchased receipt on Android

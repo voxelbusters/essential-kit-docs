@@ -60,7 +60,7 @@ Leaderboard ID: "high_score"
 4. Enter **Android Platform ID** from Google Play Console leaderboards
 5. Set **Title** for debugging reference (optional)
 
-![Add a leaderboard](/broken/files/-MKGDF05GJS_mqmC7-vZ)
+![Add a leaderboard](../../../.gitbook/assets/GameServicesAddLeaderboard.gif)
 
 ### Achievement Configuration
 
@@ -85,7 +85,7 @@ Achievement ID: "first_win"
 5. Set **Title** for debugging reference (optional)
 6. Set **Number of Steps to Unlock** (1 for single unlock, >1 for incremental)
 
-![Add an Achievement](/broken/files/-MK4anzihqrcFNFH7ec2)
+![Add an Achievement](../../../.gitbook/assets/GameServicesAddAchievement.gif)
 
 {% hint style="danger" %}
 On iOS, if you plan to deploy to multiple Apple platforms (macOS, tvOS), use leaderboard/achievement groups from the start. Group IDs must start with "grp." prefix and be unique.

@@ -20,7 +20,7 @@ Plugin uses Google Play Services to provide the functionalities of Game Services
    * Order
 4. &#x20;Click Save
 
-![The Id from this page will be the Platform Id in Essential Kit Settings for Android](/broken/files/-MKQb4V2FE85i0IX4AU5)
+![The Id from this page will be the Platform Id in Essential Kit Settings for Android](../../../.gitbook/assets/GameServicesAndroidAddLeaderboard.png)
 
 {% hint style="success" %}
 Once after saving the created leaderboard, you can see the leaderboard id  in the leaderboards section and this will be the **platform Id** for Android platform on [Essential Kit Settings](./#properties) for each leaderboard you configure.
@@ -42,7 +42,7 @@ Once after saving the created leaderboard, you can see the leaderboard id  in th
    * List Order
 4. &#x20;Click Save
 
-![The Id from this page will be the Platform Id in Essential Kit Settings for Android](/broken/files/-MKQdxU0g1v1WpzRPyYV)
+![The Id from this page will be the Platform Id in Essential Kit Settings for Android](../../../.gitbook/assets/GameServicesAndroidAddAchievement.png)
 
 
 
