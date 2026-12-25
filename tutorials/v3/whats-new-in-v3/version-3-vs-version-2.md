@@ -32,10 +32,10 @@ V3 now sends error codes along with the error message for all features. This hel
 
 #### Latest Compatibility
 
-V3 is currently compatible with Android API 35 and iOS 18
+V3 is currently compatible with Android API 36 and iOS 26
 
 {% hint style="success" %}
-Billing Services on iOS uses **Store Kit 2** and latest **Google Billing Client** **v7** (at the time of this writing), **Unity 6** compatible
+Billing Services on iOS uses **Store Kit 2** and on Android **Google Billing Client** **v9** (v8 before Unity 6), **Unity 6** compatible
 {% endhint %}
 
 #### Intuitive API (based on lots of feedback)

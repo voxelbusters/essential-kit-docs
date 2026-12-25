@@ -74,7 +74,7 @@ The simulator validates your code logic and Essential Kit integration. Always te
 ### Android Testing (Play Games)
 
 #### Pre-Testing Setup
-- [ ] Build and install on Android device (Android 5.0+ recommended)
+- [ ] Build and install on Android device (Android 6.0+ recommended)
 - [ ] Ensure Google Play Games app is installed
 - [ ] Sign in to Google Play Games with test Google account
 - [ ] Verify leaderboards and achievements exist in Play Console
@@ -160,7 +160,7 @@ Before submitting to App Store or Play Store:
 ### Google Play Store
 - [ ] Clear Play Games app data and reinstall your app
 - [ ] Verify first-run authentication experience
-- [ ] Test on multiple Android versions (at least API 21+)
+- [ ] Test on multiple Android versions (at least API 23+)
 - [ ] Verify leaderboard/achievement IDs match Play Console exactly
 - [ ] Confirm OAuth client ID is correct (if using server features)
 

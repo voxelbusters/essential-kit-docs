@@ -335,7 +335,7 @@ async void ResumeSaveFromStage(int stage)
 Task Services requires:
 - **Unity 2021.3+** (for C# async/await support)
 - **Essential Kit v3+**
-- **iOS 11+** or **Android 5.0+**
+- **iOS 15+** or **Android 6.0+**
 
 Older Unity versions may lack proper async/await support, causing compilation errors.
 

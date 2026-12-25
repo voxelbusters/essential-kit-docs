@@ -34,7 +34,7 @@ description: List of available features in Essential Kit (V3)
 * Supports <mark style="color:purple;">Subscriptions</mark>
 * Supports multiple <mark style="color:purple;">offers</mark> per subscription
 * <mark style="color:purple;">Restore</mark> purchases
-* Uses latest <mark style="color:purple;">Store Kit v2</mark> on iOS and <mark style="color:purple;">Billing Client 7.1.1</mark> on Android
+* Uses latest <mark style="color:purple;">Store Kit v2</mark> on iOS and <mark style="color:purple;">Billing Client 9.1.0</mark> on Android (8.0.0 before Unity 6)
 
 #### Cloud Services
 

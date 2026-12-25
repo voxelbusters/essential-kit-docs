@@ -65,7 +65,7 @@ The simulator uses sample images included with Essential Kit. Test your UI layou
 ## Pre-Submission Review
 - [ ] Reset app permissions in device settings and reinstall to confirm first-run experience
 - [ ] Capture screenshots or screen recordings of permission flows for compliance documentation
-- [ ] Test with devices at minimum supported OS version (iOS 12, Android 5.0)
+- [ ] Test with devices at minimum supported OS version (iOS 15, Android 6.0)
 - [ ] Verify media operations work correctly after app backgrounding and returning
 - [ ] Test with poor network conditions (for server uploads of selected media)
 

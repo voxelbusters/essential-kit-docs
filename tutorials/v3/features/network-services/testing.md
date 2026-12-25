@@ -42,13 +42,13 @@ Use these checks to confirm your Network Services integration before release.
 
 ### iOS Testing
 - [ ] Verify Reachability framework linked automatically (check Xcode project)
-- [ ] Test on iOS 12+ devices (minimum supported version)
+- [ ] Test on iOS 15+ devices (minimum supported version)
 - [ ] Verify smooth handling of WiFi/cellular handoff
 - [ ] Test with VPN active - verify connectivity detection works correctly
 
 ### Android Testing
 - [ ] Verify `ACCESS_NETWORK_STATE` permission added automatically (check AndroidManifest.xml)
-- [ ] Test on Android 5.0+ devices (minimum supported version)
+- [ ] Test on Android 6.0+ devices (minimum supported version)
 - [ ] Test on Android 10+ with scoped storage
 - [ ] Verify ConnectivityManager API level adaptation (older vs newer Android versions)
 

@@ -6,7 +6,7 @@
 
 [**Essential Kit**](https://link.voxelbusters.com/essentialkit) (V3) a true cross platform tool for Unity which provides unique and unified way to access native functionality on mobile platforms.
 
-> Supported platforms : **iOS 15+ (till iOS 18)** | **Android 21+ (till API 35) | tvOS (Beta) | Android PC (Beta)**
+> Supported platforms : **iOS 15+ (till iOS 26)** | **Android 23+ (till API 36) | tvOS (Beta) | Android PC (Beta)**
 
 > **450+** 🌟🌟🌟🌟🌟 | Used by **25,000+ developers** world-wide
 
@@ -119,7 +119,7 @@ However, rest of the features are supported and unsupported features has null im
 * Support content version compatibility for multiplayer
 * Announce and enforce seasonal updates or new maps
 
-💰 In-App Purchases (Billing Services / IAP): Uses StoreKit 2 (iOS, tvOS) and Google Billing 7.x (Android). Supports consumables, non-consumables, subscriptions with multiple offers.
+💰 In-App Purchases (Billing Services / IAP): Uses StoreKit 2 (iOS, tvOS) and Google Billing 9.x (Android, 8.x before Unity 6). Supports consumables, non-consumables, subscriptions with multiple offers.
 
 * Selling skins, coins, or ad-free upgrades
 * Battle pass or season ticket subscriptions
@@ -229,7 +229,7 @@ However, rest of the features are supported and unsupported features has null im
 ### Why Choose Us?
 
 * Custom-coded and privacy-first: We don’t rely on third-party plugins, ensuring full control over your product’s functionality and privacy.
-* Fast updates: We’re often the first to integrate updates for native libraries (e.g., StoreKit 2, Billing Client V6, V7).
+* Fast updates: We’re often the first to integrate updates for native libraries (e.g., StoreKit 2, Billing Client V8, V9).
 * Extensive automation: Includes features like manifest generation, dependency handling, and build post-processing.
 * Future plans: We’re working on open-sourcing major parts of the plugin to avoid vendor lock-in and ensure long-term flexibility.
 
