@@ -305,7 +305,7 @@ if (SocialShareComposer.IsComposerAvailable(SocialShareComposerType.Twitter))
 {
     SharingServices.ShowSocialShareComposer(
         SocialShareComposerType.Twitter,
-        callback: result => Debug.Log($"Twitter share: {result.ResultCode}"),
+        callback: (result, error) => Debug.Log($"Twitter share: {result.ResultCode}"),
         ShareItem.Text("Join me in the game!")
     );
 }
@@ -313,7 +313,7 @@ else
 {
     Debug.Log("Twitter unavailable, using ShareSheet fallback");
     SharingServices.ShowShareSheet(
-        callback: result => Debug.Log($"ShareSheet fallback: {result.ResultCode}"),
+        callback: (result, error) => Debug.Log($"ShareSheet fallback: {result.ResultCode}"),
         ShareItem.Text("Join me in the game!")
     ); // Let user choose other apps
 }

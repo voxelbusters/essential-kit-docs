@@ -139,17 +139,7 @@ androidProperties.Tag = "energy_refill"; // Always replaces previous energy noti
 androidProperties.Tag = "daily_reward"; // All daily rewards use same notification slot
 ```
 
-**On iOS**, use thread identifiers to group related notifications:
-
-```csharp
-var iosProperties = new NotificationIosProperties();
-iosProperties.ThreadIdentifier = "tournament_updates"; // Groups tournament notifications together
-
-var notification = NotificationBuilder.CreateNotification("notif_id")
-    .SetTitle("Tournament Update")
-    .SetIosProperties(iosProperties)
-    .Create();
-```
+**On iOS**, Essential Kit does not support thread identifiers, so you cannot choose which notifications are grouped together.
 
 ## Can I show notifications when the app is in foreground on Android?
 

@@ -276,7 +276,7 @@ public class DetailedEmailComposer : MonoBehaviour
             </body>
             </html>
         ";
-        composer.SetBody(htmlBody, isHtmlBody: true);
+        composer.SetBody(htmlBody, isHtml: true);
 
         // Add screenshot attachment
         if (screenshot != null)

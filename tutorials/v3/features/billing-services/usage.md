@@ -515,7 +515,7 @@ void ProcessPendingTransactions()
     foreach (var transaction in BillingServices.GetTransactions())
     {
         if (transaction.TransactionState == BillingTransactionState.Purchased &&
-            (transaction.ReceiptVerificationState == BillingReceiptVerificationState.NotDetermined || transaction.ReceiptVerificationState == BillingReceiptVerificationState.Success)
+            (transaction.ReceiptVerificationState == BillingReceiptVerificationState.NotDetermined || transaction.ReceiptVerificationState == BillingReceiptVerificationState.Success))
         {
             QueueTransactionForVerification(transaction); // helper shown earlier
         }

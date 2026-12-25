@@ -61,8 +61,9 @@ Complete screenshot + save workflow:
 ```csharp
 // Use Unity's ScreenCapture or Texture2D.ReadPixels
 Texture2D screenshot = ScreenCapture.CaptureScreenshotAsTexture();
-Store in imageToSave variable
 ```
+Store in imageToSave variable
+
 Go to CheckGalleryPermission
 
 ### 2-3. Permission Check and Save

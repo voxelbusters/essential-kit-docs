@@ -183,7 +183,7 @@ void SelectDocument()
 {
     var options = new MediaContentSelectOptions(
         title: "Select Document",
-        allowedMimeType: MimeType.kPDFDocument,
+        allowedMimeType: MimeType.kPDF,
         maxAllowed: 1
     );
 
@@ -341,7 +341,7 @@ void SaveToDefaultGallery()
         fileName: "generated_image"
     );
 
-    MediaServices.SaveMediaContent(imageData, MimeType.kJPEGImage, options,
+    MediaServices.SaveMediaContent(imageData, MimeType.kJPGImage, options,
         (success, error) =>
     {
         Debug.Log(success ? "Saved successfully" : $"Save failed: {error}");

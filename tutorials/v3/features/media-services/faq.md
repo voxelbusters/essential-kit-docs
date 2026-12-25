@@ -140,9 +140,8 @@ content.AsFilePath(Application.temporaryCachePath, "upload_image",
 ### What MIME types are supported for saving?
 Common supported MIME types:
 - `MimeType.kPNGImage` - PNG images
-- `MimeType.kJPEGImage` - JPEG images
+- `MimeType.kJPGImage` - JPEG images
 - `MimeType.kMP4Video` - MP4 videos
-- `MimeType.kMOVVideo` - MOV videos (iOS)
 
 Use the appropriate MIME type matching your data format. Mismatched MIME types may cause save failures or incorrect gallery categorization.
 
